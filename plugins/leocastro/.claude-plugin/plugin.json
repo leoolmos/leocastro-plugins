@@ -1,12 +1,21 @@
 {
   "name": "leocastro",
   "displayName": "Leo Castro",
-  "version": "0.1.0",
-  "description": "A simple plugin by Leo Castro: /leocastro:hello checks that it is installed.",
+  "version": "0.2.0",
+  "description": "Everyday Brazilian lookups: CEP addresses, national holidays, phone area codes (DDD) and real exchange rates, from the free public BrasilAPI.",
   "author": {
     "name": "Leo Castro"
   },
   "homepage": "https://github.com/leoolmos/leocastro-plugins",
   "repository": "https://github.com/leoolmos/leocastro-plugins",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "brazil",
+    "brasil",
+    "cep",
+    "feriados",
+    "ddd",
+    "cambio",
+    "brasilapi"
+  ]
 }
