@@ -1,7 +1,7 @@
 {
   "name": "leocastro",
   "displayName": "Leo Castro",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Everyday Brazilian lookups: CEP addresses, national holidays, phone area codes (DDD) and real exchange rates, from the free public BrasilAPI.",
   "author": {
     "name": "Leo Castro"
