@@ -1,0 +1,16 @@
+{
+  "name": "leocastro",
+  "owner": {
+    "name": "Leo Castro"
+  },
+  "metadata": {
+    "description": "Claude plugins by Leo Castro"
+  },
+  "plugins": [
+    {
+      "name": "leocastro",
+      "source": "./plugins/leocastro",
+      "description": "A simple plugin by Leo Castro: /leocastro:hello checks that it is installed."
+    }
+  ]
+}

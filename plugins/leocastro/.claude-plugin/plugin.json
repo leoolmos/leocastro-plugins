@@ -1,0 +1,12 @@
+{
+  "name": "leocastro",
+  "displayName": "Leo Castro",
+  "version": "0.1.0",
+  "description": "A simple plugin by Leo Castro: /leocastro:hello checks that it is installed.",
+  "author": {
+    "name": "Leo Castro"
+  },
+  "homepage": "https://github.com/leoolmos/leocastro-plugins",
+  "repository": "https://github.com/leoolmos/leocastro-plugins",
+  "license": "MIT"
+}
