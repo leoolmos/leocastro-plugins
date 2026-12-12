@@ -6,11 +6,11 @@ description: Shows the Brazilian real exchange rate for a currency (dollar, euro
 Show the exchange rate between the Brazilian real (BRL) and another currency.
 
 1. Work out the currency's three-letter code (for example USD, EUR, GBP, JPY, CHF, CAD, AUD). If
-   the user named none, use USD. If you are not sure the currency is covered, fetch
-   `https://brasilapi.com.br/api/cambio/v1/moedas` to check.
+   the user named none, use USD. If you are not sure the currency is covered, check the list of
+   currencies in BrasilAPI's exchange rate service (cambio), version 1.
 2. Use the date the user named, in `YYYY-MM-DD` format. If they named none, use today's date.
-3. Fetch `https://brasilapi.com.br/api/cambio/v1/cotacao/<CODE>/<YYYY-MM-DD>` with your web fetch
-   tool (a plain GET; no key or login is needed).
+3. Look up the rate for that code and date in BrasilAPI's exchange rate service (cambio), version
+   1, with your web fetch tool. It is a free public service: a plain GET, with no key or login.
 4. If the reply is an error or has no rates (a weekend, a holiday, or a day not published yet), try
    the previous day, up to 5 days back, and say which day you used.
 5. The reply has several bulletins for the day. Use the last one (the closing rate, "FECHAMENTO PTAX",

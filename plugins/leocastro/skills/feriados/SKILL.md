@@ -7,8 +7,8 @@ List Brazil's national public holidays.
 
 1. Use the year the user named. If they named none, use the current year. BrasilAPI covers the
    years 1900 to 2199; for any other year, say so and stop.
-2. Fetch `https://brasilapi.com.br/api/feriados/v1/<year>` with your web fetch tool (a plain GET;
-   no key or login is needed).
+2. Look the year up in BrasilAPI's national holidays service (feriados), version 1, with your web
+   fetch tool. It is a free public service: a plain GET of the year, with no key or login.
 3. Answer in the user's language with a short table: date, weekday, holiday name.
 4. After the table, point out the holidays that fall on a Tuesday or a Thursday (a likely long
    weekend, "feriado prolongado") and the ones that fall on a Saturday or a Sunday.
